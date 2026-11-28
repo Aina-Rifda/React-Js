@@ -1,20 +1,29 @@
+/**
+ * Komponen Formulir Kontak & Konsultasi (ContactForm)
+ * Dilengkapi dengan state management formulir, validasi input, 
+ * feedback state sukses, dan panel informasi kontak kantor.
+ */
 import { useState } from 'react';
 import { MailIcon, MapPinIcon, PhoneIcon, CheckCircleIcon } from './Icons';
 
 export default function ContactForm() {
+  // State untuk menyimpan nilai input formulir
   const [formData, setFormData] = useState({ 
     nama: '', 
     email: '', 
     layanan: 'Web Development',
     pesan: '' 
   });
+  // State untuk menandai status pengiriman formulir
   const [submitted, setSubmitted] = useState(false);
 
+  // Menangani perubahan data input
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData({ ...formData, [name]: value });
   };
 
+  // Menangani submit formulir dan validasi data
   const handleSubmit = (e) => {
     e.preventDefault();
     if (formData.nama && formData.email && formData.pesan) {
@@ -26,6 +35,7 @@ export default function ContactForm() {
 
   return (
     <div className="contact-layout">
+      {/* Sisi Kiri: Informasi Kontak Kantor & Jam Kerja */}
       <div className="contact-info-panel">
         <span className="section-tag">Konsultasi Gratis</span>
         <h2 className="contact-title">Mulai Diskusi Proyek Digital Anda Hari Ini</h2>
@@ -71,6 +81,7 @@ export default function ContactForm() {
         </div>
       </div>
 
+      {/* Sisi Kanan: Formulir Interaktif / State Sukses */}
       <div className="contact-form-panel">
         {submitted ? (
           <div className="contact-success-state">

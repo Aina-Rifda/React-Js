@@ -1,3 +1,8 @@
+/**
+ * Komponen Daftar Layanan (Services Section)
+ * Menyajikan 6 pilar layanan rekayasa perangkat lunak utama TechNova
+ * dengan kartu interaktif dan ikon vektor.
+ */
 import { motion } from 'framer-motion';
 import ServicesCard from './ServicesCard';
 import { 
@@ -10,6 +15,7 @@ import {
 } from './Icons';
 
 export default function ServicesSection() {
+  // Data master layanan teknologi yang ditawarkan
   const dataLayanan = [
     {
       id: 1,
@@ -64,6 +70,7 @@ export default function ServicesSection() {
   return (
     <section className="section services-section" id="services">
       <div className="section-container">
+        {/* Header Bagian Layanan */}
         <div className="section-header">
           <span className="section-tag">Layanan Terpadu</span>
           <h2 className="section-title">Keahlian Teknologi untuk Segala Kebutuhan</h2>
@@ -72,6 +79,7 @@ export default function ServicesSection() {
           </p>
         </div>
 
+        {/* Grid Kartu Layanan */}
         <div className="services-grid">
           {dataLayanan.map((item, index) => (
             <motion.div

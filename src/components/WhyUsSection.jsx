@@ -1,7 +1,12 @@
+/**
+ * Komponen Keunggulan (Why Us Section)
+ * Menguraikan pilar keunggulan dan diferensiasi utama TechNova dibanding kompetitor.
+ */
 import { motion } from 'framer-motion';
 import { ZapIcon, ShieldCheckIcon, CheckCircleIcon } from './Icons';
 
 export default function WhyUsSection() {
+  // Data keunggulan utama
   const keunggulan = [
     {
       id: 1,
@@ -27,6 +32,7 @@ export default function WhyUsSection() {
     <section className="section why-us-section" id="why-us">
       <div className="section-container">
         <div className="why-us-grid">
+          {/* Sisi Kiri: Deskripsi & Checklist Jaminan */}
           <div className="why-us-text-side">
             <span className="section-tag">Mengapa TechNova?</span>
             <h2 className="section-title text-left">Standar Rekayasa Tinggi untuk Hasil yang Berkelanjutan</h2>
@@ -49,6 +55,7 @@ export default function WhyUsSection() {
             </div>
           </div>
 
+          {/* Sisi Kanan: Kartu Fitur Keunggulan */}
           <div className="why-us-cards-side">
             {keunggulan.map((item, index) => {
               const Icon = item.icon;

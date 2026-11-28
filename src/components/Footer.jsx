@@ -1,10 +1,17 @@
+/**
+ * Komponen Penutup / Footer (Footer)
+ * Menampilkan ringkasan profil TechNova, tautan navigasi cepat, 
+ * daftar layanan, info legal, serta hak cipta dinamis.
+ */
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
     <footer className="modern-footer">
       <div className="footer-container">
+        {/* Grid 4 Kolom Informasi Footer */}
         <div className="footer-top-grid">
+          {/* Kolom 1: Brand & Ringkasan */}
           <div className="footer-brand-col">
             <div className="footer-brand">
               <div className="brand-icon-wrapper">
@@ -19,6 +26,7 @@ export default function Footer() {
             </p>
           </div>
 
+          {/* Kolom 2: Navigasi Internal */}
           <div className="footer-links-col">
             <h4 className="footer-title">Navigasi</h4>
             <ul className="footer-list">
@@ -30,6 +38,7 @@ export default function Footer() {
             </ul>
           </div>
 
+          {/* Kolom 3: Layanan Unggulan */}
           <div className="footer-links-col">
             <h4 className="footer-title">Layanan Unggulan</h4>
             <ul className="footer-list">
@@ -41,6 +50,7 @@ export default function Footer() {
             </ul>
           </div>
 
+          {/* Kolom 4: Alamat & Kontak */}
           <div className="footer-links-col">
             <h4 className="footer-title">Lokasi & Kontak</h4>
             <p className="footer-contact-text">
@@ -54,6 +64,7 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* Baris Bawah: Hak Cipta & Kebijakan Privasi */}
         <div className="footer-bottom-bar">
           <p>&copy; {currentYear} PT TechNova Solusindo Indonesia. Seluruh hak cipta dilindungi.</p>
           <div className="footer-legal-links">

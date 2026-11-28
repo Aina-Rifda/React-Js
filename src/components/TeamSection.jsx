@@ -1,6 +1,12 @@
+/**
+ * Komponen Tim Ahli (Team Section)
+ * Memperkenalkan jajaran arsitek sistem, desainer, dan developer
+ * dengan foto profil yang telah diselaraskan dengan nama dan gender masing-masing.
+ */
 import { motion } from 'framer-motion';
 
 export default function TeamSection() {
+  // Data profil pimpinan dan spesialis teknis
   const anggotaTim = [
     { 
       id: 1, 
@@ -39,6 +45,7 @@ export default function TeamSection() {
   return (
     <section className="section team-section" id="team">
       <div className="section-container">
+        {/* Header Bagian Tim */}
         <div className="section-header">
           <span className="section-tag">Talenta Ahli</span>
           <h2 className="section-title">Dipimpin oleh Para Profesional Berpengalaman</h2>
@@ -47,6 +54,7 @@ export default function TeamSection() {
           </p>
         </div>
 
+        {/* Grid Kartu Profil Anggota Tim */}
         <div className="team-grid">
           {anggotaTim.map((anggota, index) => (
             <motion.div

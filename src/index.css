@@ -1,7 +1,14 @@
+/**
+ * Global Stylesheet & Design Tokens (index.css)
+ * Berisi konfigurasi variabel CSS sistem (Design Tokens),
+ * normalisasi CSS (reset), dan aturan tipografi dasar.
+ */
+
 :root {
+  /* Pengaturan Font Utama */
   --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   
-  /* Primary & Accent Palettes */
+  /* Palet Warna Primer & Aksen Modern (Tech Startup Theme) */
   --primary: #4f46e5;
   --primary-hover: #4338ca;
   --primary-light: #eef2ff;
@@ -9,7 +16,7 @@
   --accent-cyan: #06b6d4;
   --accent-pink: #ec4899;
   
-  /* Neutral Slates */
+  /* Palet Warna Netral (Slate Shades) */
   --slate-900: #0f172a;
   --slate-800: #1e293b;
   --slate-700: #334155;
@@ -21,12 +28,12 @@
   --slate-100: #f1f5f9;
   --slate-50: #f8fafc;
   
-  /* Surface & Borders */
+  /* Latar Belakang & Border */
   --bg-main: #f8fafc;
   --card-bg: #ffffff;
   --border-color: rgba(226, 232, 240, 0.85);
   
-  /* High-end Shadows */
+  /* Sistem Bayangan (Box Shadows) */
   --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
   --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.07), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
   --shadow-lg: 0 12px 24px -4px rgba(15, 23, 42, 0.08), 0 4px 6px -2px rgba(15, 23, 42, 0.03);
@@ -34,12 +41,14 @@
   --shadow-card-hover: 0 20px 32px -8px rgba(79, 70, 229, 0.12), 0 4px 12px rgba(15, 23, 42, 0.05);
 }
 
+/* Reset Box Model untuk Semua Elemen */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* Pengaturan Dasar Dokumen HTML */
 html {
   scroll-behavior: smooth;
   font-family: var(--font-family);
@@ -49,17 +58,20 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Pengaturan Body Halaman */
 body {
   min-width: 320px;
   min-height: 100vh;
   overflow-x: hidden;
 }
 
+/* Normalisasi Tautan */
 a {
   color: inherit;
   text-decoration: none;
 }
 
+/* Pewarisan Font untuk Form Elemen */
 button, input, select, textarea {
   font-family: inherit;
 }
